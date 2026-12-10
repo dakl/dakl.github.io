@@ -1,7 +1,7 @@
 ### Site Settings ###
 title               : Daniel Klevebring
 description         : >-
-                      Senior AI Engineer at Odevo building agentic systems.
+                      ML Lead at BookBeat.
 baseurl             : ""
 url                 : "https://dakl.github.io"
 remote_theme        : yousinix/portfolYOU
